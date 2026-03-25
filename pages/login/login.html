@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кіру - Қазақы Үй</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="login-header">
+                <h1>Қош келдіңіз!</h1>
+                <p>Жүйеге кіру үшін деректеріңізді енгізіңіз</p>
+            </div>
+
+            <form class="login-form">
+                <div class="input-field">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email немесе телефон" required>
+                </div>
+
+                <div class="input-field">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" placeholder="Құпия сөз" required>
+                    <i class="fa-solid fa-eye-slash toggle-password" onclick="togglePass()"></i>
+                </div>
+
+                <div class="forgot-link">
+                    <a href="#">Құпия сөзді ұмыттыңыз ба?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Кіру</button>
+            </form>
+
+            <div class="divider">
+                <span>немесе</span>
+            </div>
+
+            <div class="social-auth">
+                <button class="google-login">
+                    <img src="../../icon/google/google.jpg" alt="Google">
+                    Google арқылы кіру
+                </button>
+            </div>
+
+            <div class="login-footer">
+                Аккаунтыңыз жоқ па? <a href="../register/register.html">Тіркелу</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

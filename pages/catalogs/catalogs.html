@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақы Үй - Толық Интерфейс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="../../index.html" class="logo-box">
+            <img src="../../icon/logo/logo.png" alt="Логотип">
+        </a>
+
+        <div class="search-wrapper">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="search-input" placeholder="Іздеу">
+            </div>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <button class="close-btn" onclick="toggleMenu()">&times;</button>
+        
+        <ul class="nav-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-house"></i> Басты бет</a></li>
+            <li><a href="../../pages/catalogs/catalogs.html"><i class="fa-solid fa-shapes"></i> Каталог</a></li>
+            <li><a href="../../pages/chats/chats.html"><i class="fa-solid fa-comment-dots"></i> Чат</a></li>
+            <li><a href="../../pages/selecteds/selecteds.html"><i class="fa-solid fa-heart"></i> Таңдалғандар</a></li>
+            <li><a href="../../pages/profile/profile.html"><i class="fa-solid fa-circle-user"></i> Профиль</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="lang-container">
+                <i class="fa-solid fa-globe"></i>
+                <div class="lang-options">
+                    <span class="lang-link">Қаз</span>
+                    <span>/</span>
+                    <span class="lang-link">Рус</span>
+                </div>
+            </div>
+
+            <a href="../../pages/settings/settings.html" class="settings-link">
+                <i class="fa-solid fa-gear"></i> Параметрлер
+            </a>
+
+            <div class="social-group">
+                <a href="#" class="social-item"><img src="../../icon/social-networks/tiktok.jpg" alt="TikTok"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/instagram.jpg" alt="Instagram"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/telegram.jpg" alt="Telegram"></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bottom-menu">
+        <a href="../../index.html" class="menu-item">
+            <i class="fas fa-house"></i>
+        </a>
+        <a href="../../pages/catalogs/catalogs.html" class="menu-item active">
+            <i class="fas fa-shapes"></i>
+        </a>
+        <a href="../../pages/chats/chats.html" class="menu-item">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+        <a href="../../pages/selecteds/selecteds.html" class="menu-item">
+            <i class="fas fa-heart"></i>
+        </a>
+        <a href="../../pages/profile/profile.html" class="menu-item">
+            <i class="fas fa-circle-user"></i>
+        </a>
+    </div>
+
+    <main style="padding: 10px;">
+
+        <div class="catalog-container">
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-1.png" alt="Каталог 1">
+        </div>
+        <span class="catalog-title">Заманауи</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-2.png" alt="Каталог 2">
+        </div>
+        <span class="catalog-title">Классикалық</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-3.png" alt="Каталог 3">
+        </div>
+        <span class="catalog-title">Минимализм</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-4.png" alt="Каталог 4">
+        </div>
+        <span class="catalog-title">Хай-тек</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-5.png" alt="Каталог 5">
+        </div>
+        <span class="catalog-title">Лофт</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-6.png" alt="Каталог 6">
+        </div>
+        <span class="catalog-title">Бір қабатты</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-7.png" alt="Каталог 7">
+        </div>
+        <span class="catalog-title">Екі қабатты</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-8.png" alt="Каталог 8">
+        </div>
+        <span class="catalog-title">Мансардалы</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-9.png" alt="Каталог 9">
+        </div>
+        <span class="catalog-title">Таунхаус</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-10.png" alt="Каталог 10">
+        </div>
+        <span class="catalog-title">Коттедждер</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-11.png" alt="Каталог 11">
+        </div>
+        <span class="catalog-title">Виллалар</span>
+    </a>
+
+    <a href="../../index.html" class="catalog-item">
+        <div class="catalog-image-box">
+            <img src="catalogs-images/catalog-12.png" alt="Каталог 12">
+        </div>
+        <span class="catalog-title">Комерциялық</span>
+    </a>
+</div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

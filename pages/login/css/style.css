@@ -1,0 +1,175 @@
+:root {
+    --primary-blue: #00aaff;
+    --bg-light: #f8fafc;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+    position: relative;
+}
+
+/* Карточка стилі */
+.login-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 170, 255, 0.08);
+    text-align: center;
+}
+
+.login-header h1 {
+    font-size: 26px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+/* Енгізу өрістері */
+.input-field {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-field i:not(.toggle-password) {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary-blue);
+    font-size: 17px;
+}
+
+.input-field input {
+    width: 100%;
+    padding: 15px 15px 15px 50px;
+    background: #f8fafc;
+    border: 1px solid #f1f5f9;
+    border-radius: 16px;
+    outline: none;
+    font-size: 15px;
+    transition: var(--transition);
+}
+
+.input-field input:focus {
+    border-color: var(--primary-blue);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(0, 170, 255, 0.1);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #cbd5e1;
+    cursor: pointer;
+}
+
+.forgot-link {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forgot-link a {
+    font-size: 13px;
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Батырма */
+.login-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 170, 255, 0.25);
+    transition: var(--transition);
+}
+
+.login-btn:active {
+    transform: scale(0.97);
+}
+
+/* Бөлгіш */
+.divider {
+    margin: 30px 0;
+    position: relative;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.divider span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 0 15px;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+/* Google батырмасы */
+.google-login {
+    width: 100%;
+    padding: 14px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-weight: 500;
+    color: #475569;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.google-login img {
+    width: 20px;
+}
+
+.google-login:hover {
+    background: #f8fafc;
+}
+
+.login-footer {
+    margin-top: 35px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.login-footer a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+}

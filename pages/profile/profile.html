@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақы Үй - Толық Интерфейс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="../../index.html" class="logo-box">
+            <img src="../../icon/logo/logo.png" alt="Логотип">
+        </a>
+
+        <div class="search-wrapper">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="search-input" placeholder="Іздеу">
+            </div>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <button class="close-btn" onclick="toggleMenu()">&times;</button>
+        
+        <ul class="nav-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-house"></i> Басты бет</a></li>
+            <li><a href="../../pages/catalogs/catalogs.html"><i class="fa-solid fa-shapes"></i> Каталог</a></li>
+            <li><a href="../../pages/chats/chats.html"><i class="fa-solid fa-comment-dots"></i> Чат</a></li>
+            <li><a href="../../pages/selecteds/selecteds.html"><i class="fa-solid fa-heart"></i> Таңдалғандар</a></li>
+            <li><a href="../../pages/profile/profile.html"><i class="fa-solid fa-circle-user"></i> Профиль</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="lang-container">
+                <i class="fa-solid fa-globe"></i>
+                <div class="lang-options">
+                    <span class="lang-link">Қаз</span>
+                    <span>/</span>
+                    <span class="lang-link">Рус</span>
+                </div>
+            </div>
+
+            <a href="../../pages/settings/settings.html" class="settings-link">
+                <i class="fa-solid fa-gear"></i> Параметрлер
+            </a>
+
+            <div class="social-group">
+                <a href="#" class="social-item"><img src="../../icon/social-networks/tiktok.jpg" alt="TikTok"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/instagram.jpg" alt="Instagram"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/telegram.jpg" alt="Telegram"></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bottom-menu">
+        <a href="../../index.html" class="menu-item">
+            <i class="fas fa-house"></i>
+        </a>
+        <a href="../../pages/catalogs/catalogs.html" class="menu-item">
+            <i class="fas fa-shapes"></i>
+        </a>
+        <a href="../../pages/chats/chats.html" class="menu-item">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+        <a href="../../pages/selecteds/selecteds.html" class="menu-item">
+            <i class="fas fa-heart"></i>
+        </a>
+        <a href="../../pages/profile/profile.html" class="menu-item active">
+            <i class="fas fa-circle-user"></i>
+        </a>
+    </div>
+
+    <main style="padding: 10px;">
+
+        <main class="profile-container">
+    <section class="profile-header">
+    <div class="avatar-wrapper">
+        <div class="avatar-icon-placeholder">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <button class="edit-badge"><i class="fa-solid fa-pen"></i></button>
+    </div>
+    <h2 class="user-name">Qazaqy Projects</h2>
+    <div class="user-meta">
+        <span class="role-tag">Клиент</span>
+        <span class="id-tag">ID: 123456</span>
+    </div>
+</section>
+
+
+    <section class="stats-card">
+        <div class="stat-item">
+            <span class="stat-label">Баланс</span>
+            <span class="stat-value">0 ₸</span>
+        </div>
+        <div class="stat-divider"></div>
+        <a href="#" class="stat-item link-item">
+            <span class="stat-label">Тапсырыстар</span>
+            <span class="stat-value">0</span>
+        </a>
+    </section>
+
+    <section class="menu-section">
+        <div class="menu-list">
+            <div class="menu-group-title">Параметрлер</div>
+            
+            <a href="../settings/settings.html" class="menu-link">
+                <div class="menu-info">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Параметрлер</span>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <div class="menu-link lang-selector">
+                <div class="menu-info">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Тіл таңдау</span>
+                </div>
+                <div class="lang-chips">
+                    <span class="chip active">Қаз</span>
+                    <span class="chip">Рус</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-list">
+            <div class="menu-group-title">Біздің әлеуметтік желілер</div>
+            <div class="social-links-row">
+                <a href="#" class="social-btn-placeholder">
+                    <img src="../../icon/social-networks/tiktok.jpg" alt="TikTok" class="social-img">
+                </a>
+                <a href="#" class="social-btn-placeholder">
+                    <img src="../../icon/social-networks/instagram.jpg" alt="Instagram" class="social-img">
+                </a>
+                <a href="#" class="social-btn-placeholder">
+                    <img src="../../icon/social-networks/telegram.jpg" alt="Telegram" class="social-img">
+                </a>
+            </div>
+        </div>
+
+        <button class="logout-btn" onclick="location.href='../login/login.html'">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Жүйеден шығу</span>
+        </button>
+    </section>
+</main>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

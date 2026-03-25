@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақы Үй - Толық Интерфейс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo-box">
+            <img src="icon/logo/logo.png" alt="Логотип">
+        </a>
+
+        <div class="search-wrapper">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="search-input" placeholder="Іздеу">
+            </div>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <button class="close-btn" onclick="toggleMenu()">&times;</button>
+        
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Басты бет</a></li>
+            <li><a href="pages/catalogs/catalogs.html"><i class="fa-solid fa-shapes"></i> Каталог</a></li>
+            <li><a href="pages/chats/chats.html"><i class="fa-solid fa-comment-dots"></i> Чат</a></li>
+            <li><a href="pages/selecteds/selecteds.html"><i class="fa-solid fa-heart"></i> Таңдалғандар</a></li>
+            <li><a href="pages/profile/profile.html"><i class="fa-solid fa-circle-user"></i> Профиль</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="lang-container">
+                <i class="fa-solid fa-globe"></i>
+                <div class="lang-options">
+                    <span class="lang-link">Қаз</span>
+                    <span>/</span>
+                    <span class="lang-link">Рус</span>
+                </div>
+            </div>
+
+            <a href="pages/settings/settings.html" class="settings-link">
+                <i class="fa-solid fa-gear"></i> Параметрлер
+            </a>
+
+            <div class="social-group">
+                <a href="#" class="social-item"><img src="icon/social-networks/tiktok.jpg" alt="TikTok"></a>
+                <a href="#" class="social-item"><img src="icon/social-networks/instagram.jpg" alt="Instagram"></a>
+                <a href="#" class="social-item"><img src="icon/social-networks/telegram.jpg" alt="Telegram"></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bottom-menu">
+        <a href="index.html" class="menu-item active">
+            <i class="fas fa-house"></i>
+        </a>
+        <a href="pages/catalogs/catalogs.html" class="menu-item">
+            <i class="fas fa-shapes"></i>
+        </a>
+        <a href="pages/chats/chats.html" class="menu-item">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+        <a href="pages/selecteds/selecteds.html" class="menu-item">
+            <i class="fas fa-heart"></i>
+        </a>
+        <a href="pages/profile/profile.html" class="menu-item">
+            <i class="fas fa-circle-user"></i>
+        </a>
+    </div>
+
+    <main style="padding: 10px;">
+
+        <div class="news-scroll-container">
+    <a href="index.html" class="news-card"><img src="images/news/new-image-1.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-2.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-3.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-4.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-5.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-6.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-7.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-8.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-9.png" class="box-img"></a>
+    <a href="index.html" class="news-card"><img src="images/news/new-image-10.png" class="box-img"></a>
+</div>
+        <div class="catalog-scroll-container">
+    <div class="catalog-grid-wrapper">
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-1.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-2.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-3.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-4.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-5.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-6.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-7.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-8.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-9.png" class="box-img"></a>
+        <a href="index.html" class="catalog-item"><img src="images/catalogs/catalog-10.png" class="box-img"></a>
+    </div>
+</div>
+
+    </main>
+
+<main style="padding: 0px 10px 10px 10px;">
+    <h2 style="color: #333; margin: 15px 10px;">Жаңа жобалар</h2>
+    
+    <div class="projects-container">
+
+        <div class="project-card" onclick="location.href='pages/projects/project-1.html'">
+    <img src="pages/projects/projects-images/project-1.jpg" alt="Заманауи үй" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">850 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Заманауи Тұрғын Үй</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.2
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-2.html'">
+    <img src="pages/projects/projects-images/project-2.jpg" alt="Коттедж" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">1 200 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">"Aura" Коттеджі</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.5
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-3.html'">
+    <img src="pages/projects/projects-images/project-3.jpg" alt="Кеңсе" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">2 150 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">IT Орталық Кеңсесі</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 7.8
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-4.html'">
+    <img src="pages/projects/projects-images/project-4.jpg" alt="Таунхаус" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">450 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Шағын Таунхаус</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.9
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-5.html'">
+    <img src="pages/projects/projects-images/project-5.jpg" alt="Вилла" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">2 780 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Люкс Вилла</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.9
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-6.html'">
+    <img src="pages/projects/projects-images/project-6.jpg" alt="Пәтер" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">145 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Студия Пәтер</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 7.6
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-7.html'">
+    <img src="pages/projects/projects-images/project-7.jpg" alt="Эко-үй" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">980 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Эко-стиль Жобасы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.4
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-8.html'">
+    <img src="pages/projects/projects-images/project-8.jpg" alt="Мейрамхана" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">1 550 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Classic Мейрамханасы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.1
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-9.html'">
+    <img src="pages/projects/projects-images/project-9.jpg" alt="Дүкен" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">620 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Сауда Орталығы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.0
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-10.html'">
+    <img src="pages/projects/projects-images/project-10.jpg" alt="Саяжай" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">2 300 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Smart Саяжай</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.7
+        </div>
+    </div>
+</div>
+<div class="project-card" onclick="location.href='pages/projects/project-11.html'">
+    <img src="pages/projects/projects-images/project-11.jpg" alt="Лофт пәтер" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">1 120 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Loft Style Пәтері</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.7
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-12.html'">
+    <img src="pages/projects/projects-images/project-12.jpg" alt="Пентхаус" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">2 650 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Skyline Пентхаус</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.8
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-13.html'">
+    <img src="pages/projects/projects-images/project-13.jpg" alt="Коворкинг" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">580 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Open Space Коворкинг</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 7.9
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-14.html'">
+    <img src="pages/projects/projects-images/project-14.jpg" alt="Тау үйі" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">1 890 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Alpine Тау Үйі</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.3
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-15.html'">
+    <img src="pages/projects/projects-images/project-15.jpg" alt="Шағын кеңсе" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">320 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Минималистік Кеңсе</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.1
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-16.html'">
+    <img src="pages/projects/projects-images/project-16.jpg" alt="Сән салоны" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">740 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Beauty Studio Жобасы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.5
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-17.html'">
+    <img src="pages/projects/projects-images/project-17.jpg" alt="Барбекю аймағы" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">210 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Garden Барбекю Аймағы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 7.7
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-18.html'">
+    <img src="pages/projects/projects-images/project-18.jpg" alt="Қонақ үй" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">2 450 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Boutique Hotel</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.6
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-19.html'">
+    <img src="pages/projects/projects-images/project-19.jpg" alt="Бассейн" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">1 350 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Жабық Бассейн Кешені</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 9.0
+        </div>
+    </div>
+</div>
+
+<div class="project-card" onclick="location.href='pages/projects/project-20.html'">
+    <img src="pages/projects/projects-images/project-20.jpg" alt="Балалар алаңы" class="project-image">
+    <div class="project-info">
+        <div class="price-row">
+            <span class="project-price">480 000 ₸</span>
+            <button class="like-btn" onclick="event.stopPropagation(); toggleLike(this)">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+        </div>
+        <div class="project-title">Kids Park Алаңы</div>
+        <div class="project-rating">
+            <i class="fa-solid fa-star"></i> 8.3
+        </div>
+    </div>
+</div>
+
+
+        </div>
+</main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақы Үй - Толық Интерфейс</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="../../index.html" class="logo-box">
+            <img src="../../icon/logo/logo.png" alt="Логотип">
+        </a>
+
+        <div class="search-wrapper">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="search-input" placeholder="Іздеу">
+            </div>
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <nav class="sidebar" id="sidebar">
+        <button class="close-btn" onclick="toggleMenu()">&times;</button>
+        
+        <ul class="nav-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-house"></i> Басты бет</a></li>
+            <li><a href="../../pages/catalogs/catalogs.html"><i class="fa-solid fa-shapes"></i> Каталог</a></li>
+            <li><a href="../../pages/chats/chats.html"><i class="fa-solid fa-comment-dots"></i> Чат</a></li>
+            <li><a href="../../pages/selecteds/selecteds.html"><i class="fa-solid fa-heart"></i> Таңдалғандар</a></li>
+            <li><a href="../../pages/profile/profile.html"><i class="fa-solid fa-circle-user"></i> Профиль</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="lang-container">
+                <i class="fa-solid fa-globe"></i>
+                <div class="lang-options">
+                    <span class="lang-link">Қаз</span>
+                    <span>/</span>
+                    <span class="lang-link">Рус</span>
+                </div>
+            </div>
+
+            <a href="../../pages/settings/settings.html" class="settings-link">
+                <i class="fa-solid fa-gear"></i> Параметрлер
+            </a>
+
+            <div class="social-group">
+                <a href="#" class="social-item"><img src="../../icon/social-networks/tiktok.jpg" alt="TikTok"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/instagram.jpg" alt="Instagram"></a>
+                <a href="#" class="social-item"><img src="../../icon/social-networks/telegram.jpg" alt="Telegram"></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bottom-menu">
+        <a href="../../index.html" class="menu-item">
+            <i class="fas fa-house"></i>
+        </a>
+        <a href="../../pages/catalogs/catalogs.html" class="menu-item">
+            <i class="fas fa-shapes"></i>
+        </a>
+        <a href="../../pages/chats/chats.html" class="menu-item active">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+        <a href="../../pages/selecteds/selecteds.html" class="menu-item">
+            <i class="fas fa-heart"></i>
+        </a>
+        <a href="../../pages/profile/profile.html" class="menu-item">
+            <i class="fas fa-circle-user"></i>
+        </a>
+    </div>
+
+    <main style="padding: 10px;">
+
+        <div class="empty-chats">
+    <div class="chat-icon-circle">
+        <i class="fa-regular fa-comments"></i>
+    </div>
+    <h2 class="empty-title">Чаттар тізімі бос</h2>
+    <p class="empty-text">
+        Мұнда сіздің хабарламаларыңыз көрсетіледі. Әзірге ешқандай диалог басталған жоқ.
+    </p>
+</div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
